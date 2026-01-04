@@ -1,0 +1,43 @@
+{
+    "name"       : "bookmark-hub",
+    "description": "浏览器书签管理中心",
+    "private"    : true,
+    "version"    : "0.0.0",
+    "type"       : "module",
+    "scripts"    : {
+        "dev"          : "wxt",
+        "dev:firefox"  : "wxt -b firefox",
+        "build"        : "wxt build",
+        "build:firefox": "wxt build -b firefox",
+        "zip"          : "wxt zip",
+        "zip:firefox"  : "wxt zip -b firefox",
+        "compile"      : "vue-tsc --noEmit",
+        "postinstall"  : "wxt prepare"
+    },
+    "dependencies": {
+        "@element-plus/icons-vue"   : "2.1.0",
+        "@imengyu/vue3-context-menu": "1.5.0",
+        "dayjs"                     : "1.11.11",
+        "dexie"                     : "4.0.11",
+        "element-plus"              : "2.7.3",
+        "lodash-es"                 : "4.17.21",
+        "nanoid"                    : "5.1.5",
+        "normalize.css"             : "8.0.1",
+        "nprogress"                 : "1.0.0-1",
+        "pinia"                     : "2.1.7",
+        "vue"                       : "3.5.13",
+        "vue-draggable-plus"        : "0.4.1",
+        "vue-router"                : "4.5.1"
+    },
+    "devDependencies": {
+        "@antfu/eslint-config" : "2.7.0",
+        "@types/lodash-es"     : "4.17.12",
+        "@wxt-dev/module-vue"  : "1.0.2",
+        "eslint"               : "8.57.0",
+        "sass"                 : "1.49.9",
+        "typescript"           : "5.6.3",
+        "vite-plugin-svg-icons": "2.0.1",
+        "vue-tsc"              : "2.2.10",
+        "wxt"                  : "0.20.6"
+    }
+}

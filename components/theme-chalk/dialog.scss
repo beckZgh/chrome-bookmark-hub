@@ -1,0 +1,98 @@
+@use './base.scss' as *;
+
+.sd-dialog-modal {
+    user-select: none;
+}
+
+@include b('dialog') {
+    &.el-dialog {
+        user-select: text;
+        padding: 0;
+    }
+
+    .el-dialog__header {
+        padding: 0;
+        padding-bottom: 0;
+        margin-right: 0;
+    }
+
+    .el-dialog__body,
+    .el-dialog__footer {
+        padding: 0;
+    }
+
+    &__drag-icon,
+    &__close-icon {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        width: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #f6f6f6;
+            color: var(--el-color-primary);
+        }
+    }
+
+    @include e('header') {
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: 54px;
+        padding: 0 15px;
+        margin-right: 0;
+        border-bottom: 1px solid var(--el-border-color-lighter);
+
+        &-title {
+            font-size: 16px;
+        }
+    }
+
+    @include e('body') {
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    @include e('footer') {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding: 12px 15px;
+        border-top: 1px solid var(--el-border-color-lighter);
+
+        .el-button {
+            min-width: 90px;
+        }
+    }
+
+    @include e('footer-extra') {
+        flex: 1;
+        display: flex;
+        align-items: center;
+    }
+
+    &.is-fullscreen {
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+
+        .el-dialog__body {
+            flex: 1;
+            height: 0;
+            overflow: hidden;
+        }
+    }
+
+    &.el-dialog--center {
+        .sd-dialog__header,
+        .sd-dialog__footer  {
+            justify-content: center;
+        }
+    }
+}
+
